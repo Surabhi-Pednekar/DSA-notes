@@ -1,3 +1,5 @@
+#include <vector>
+using namespace std;
 class Solution {
 public:
     void rotateArrayByOne(vector<int>& nums) {
@@ -13,7 +15,7 @@ public:
 
 
 
-        OPTIMAL =>TC =>O(N) SC=>O(1)
+        //OPTIMAL =>TC =>O(N) SC=>O(1)
         int n = nums.size();
         int temp = nums[0];
         for(int i = 0;i<n;i++){
