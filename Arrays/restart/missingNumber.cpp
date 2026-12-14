@@ -1,5 +1,5 @@
 #include <vector>
-using namespace std
+using namespace std;
 class Solution {
 public:
     int missingNumber(vector<int>& nums) {
